@@ -6,7 +6,7 @@
     "sha256": "14d14112b5920d8f2e68ab3b16b80513ac22eb0ace62775fcf7e2f661792753a"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "202410041850111103.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,30 +19,35 @@
       "budget_ocr": "2b587164640d527c 91dcf30c6053f973 1",
       "gcv_page": "- - 0",
       "words": "12b32a155fc1f367 28879e99ca41af4a 1",
-      "text_check": "5e1dfd8fd1b22b2f 903567eab489b325 1",
-      "shapes": "- - 1",
-      "lines": "44bf00a855b6eba3 27684a17bf6db2b5 1",
-      "layout": "177852bb8965bcbd f11150193f09be12 1",
-      "tables": "655994898d5c1686 9514aa2a9371cf01 1",
-      "table_check": "99b4731c3ba1756a fd2ad19bed9ab205 1",
-      "split": "02f5cc531278724b 0adec088ed9598eb 1",
-      "roles": "8eabb7d3b24b9988 a362063d93f77b47 1",
-      "lists": "d7fd3fded2cefed1 51d21c7a37166b60 1",
-      "role_check": "ae66e878affcdb8b 8ff3eb963f7374fa 1",
-      "block_check": "92b2124562f85db4 5e69adfd6ba16753 1",
-      "values": "b0654f6857c023b8 5bd2d2b6fa88f60c 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "fa4774f2de7ca675 1434cfcd94f011e8 1",
+      "shapes": "315378c2e12953ed e8cd453cb54a83f3 1",
+      "lines": "ab790450b866f3c1 d3bc71a793c2f491 1",
+      "layout": "d1c81f3e87cac45b 18e5fe5bdcd3cf35 1",
+      "tables": "225306f68cdb4bd9 bc1c8d057b460414 1",
+      "table_check": "6726ee50f4815848 0f3e4414a43e272e 1",
+      "split": "a7e965b94c320588 564d45c6e665dad5 1",
+      "roles": "e6df0200167acad8 8acbef56386d1ae3 1",
+      "lists": "095e22c63a726665 5f56d297044463b4 1",
+      "role_check": "d383ed57aa026f77 6435ce72f81b4b46 1",
+      "block_check": "f94b97f19ba16419 dfc5c76779bfffed 1",
+      "values": "9b3bb5be5aaa0443 95fea050faf35a59 1",
+      "issues_report": "3d2f9761541db04e - 1",
+      "repeats_report": "c25931341d1793aa - 1",
+      "tables_report": "3c75b86abdd113c7 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 2,
+    "total": 6,
     "by_code": {
+      "core:table_column_empty": {
+        "severity": "info",
+        "count": 5,
+        "step": "table_check"
+      },
       "core:table_review": {
         "severity": "info",
-        "count": 2,
+        "count": 1,
         "step": "block_check"
       }
     }
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "6e6d58caaed92254"
+      "config_hash": "7e47b455d8fd3cf0"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/202410041850111103.pdf.govdoc.json.zst",
-    "sha256": "9172fe7ecedd10edf791f7316ff4d49eee7094113af8ca99cc0a35de45262461",
-    "size": 27652,
-    "revision": 19
+    "sha256": "812b2c4a93c19f345134df1bef613bfcd3260dcf520e4fc5aeb6d2b1aa0bd4c9",
+    "size": 35577,
+    "revision": 31
   },
   "pages": 4,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "3975f57ba6f8d706"
 }
