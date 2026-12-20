@@ -10,27 +10,27 @@ pages read by OCR                                        214                    
 scans (a page with no text layer)                    0 (0%)      0.2%         0 (0%)         -         0 (0%)         -         0 (0%)      0.2%
 legacy font or hidden text, read by OCR             41 (2%)      1.3%     14 (17.3%)         -      22 (3.3%)         -       5 (0.4%)      1.3%
 pages read by OCR [of pages]                     214 (2.1%)      1.2%     79 (30.7%)         -     113 (3.8%)         -      22 (0.3%)      1.2%
-words a page (median)                                   234       248            229         -            227         -            237       248
+words a page (median)                                   233       248            212         -            226         -            237       248
 under 30 words a page                                0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
 characters not converted                          52 (2.6%)        2%       1 (1.2%)         -      22 (3.3%)         -      29 (2.2%)        2%
 no subject                                        63 (3.1%)      0.1%       5 (6.2%)!        -      52 (7.9%)!        -       6 (0.5%)      0.1%
 no order number                                   10 (0.5%)      0.1%       8 (9.9%)!        -       1 (0.2%)         -       1 (0.1%)      0.1%
 no order kind                                     11 (0.5%)      0.3%       8 (9.9%)!        -       2 (0.3%)         -       1 (0.1%)      0.3%
-no issue date                                     66 (3.2%)      3.3%      9 (11.1%)         -      19 (2.9%)         -      38 (2.9%)      3.3%
+no issue date                                     65 (3.2%)      3.3%       8 (9.9%)         -      19 (2.9%)         -      38 (2.9%)      3.3%
 no GR code                                        65 (3.2%)      0.8%     43 (53.1%)!        -      11 (1.7%)         -      11 (0.9%)      0.8%
 no issue date, nor the portal's                      0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
 no decision section                                9 (0.4%)      0.4%       5 (6.2%)         -         0 (0%)         -       4 (0.3%)      0.4%
 no masthead section                                5 (0.2%)        0%       5 (6.2%)         -         0 (0%)         -         0 (0%)        0%
-no signature section                              16 (0.8%)      0.9%     10 (12.3%)!        -       3 (0.5%)         -       3 (0.2%)      0.9%
-a section found without its heading              191 (9.4%)      8.7%     49 (60.5%)         -       66 (10%)         -      76 (5.9%)      8.7%
+no signature section                               8 (0.4%)      0.9%       8 (9.9%)         -         0 (0%)         -         0 (0%)      0.9%
+a section found without its heading              152 (7.5%)      8.7%     20 (24.7%)         -      56 (8.5%)         -      76 (5.9%)      8.7%
 with tables                                   1,381 (67.9%)     76.1%       4 (4.9%)         -    438 (66.2%)         -    939 (72.8%)     76.1%
 a table cell spilling                             68 (3.3%)      1.9%       4 (4.9%)         -      11 (1.7%)         -      53 (4.1%)      1.9%
 a scan's table not kept                              0 (0%)      0.1%         0 (0%)         -         0 (0%)         -         0 (0%)      0.1%
-flagged: a sentence cut in two                  396 (19.5%)     20.3%       64 (79%)         -    182 (27.5%)         -    150 (11.6%)     20.3%
-flagged: a table to check                         345 (17%)      9.1%     11 (13.6%)         -    178 (26.9%)         -    156 (12.1%)      9.1%
-flagged: list lines read as one paragraph         55 (2.7%)      0.8%     23 (28.4%)!        -      17 (2.6%)         -      15 (1.2%)      0.8%
-flagged: suspect characters                     328 (16.1%)     19.4%     15 (18.5%)!        -    109 (16.5%)         -    204 (15.8%)     19.4%
-issue date = portal's date (of those read)    1,922 (98.8%)     99.6%     51 (89.5%)         -    630 (99.1%)         -  1,241 (99.1%)     99.6%
+flagged: a sentence cut in two                  388 (19.1%)     20.3%     57 (70.4%)         -    181 (27.3%)         -    150 (11.6%)     20.3%
+flagged: a table to check                       344 (16.9%)      9.1%     10 (12.3%)         -    178 (26.9%)         -    156 (12.1%)      9.1%
+flagged: list lines read as one paragraph         43 (2.1%)      0.8%     11 (13.6%)!        -      17 (2.6%)         -      15 (1.2%)      0.8%
+flagged: suspect characters                       325 (16%)     19.4%     12 (14.8%)         -    109 (16.5%)         -    204 (15.8%)     19.4%
+issue date = portal's date (of those read)    1,938 (98.9%)     99.6%     64 (91.4%)         -    633 (99.4%)         -  1,241 (99.1%)     99.6%
 GR code = portal's code (of those read)                   -         -              -         -              -         -              -         -
 
 ! worse than mahbah, mahdis, mahtrib by 5 points or more
@@ -40,10 +40,8 @@ the GRs behind each flag (to find the cause):
   no order number: 10 GRs, review/setup/scorecard/no_order_number.tsv
   no order kind: 11 GRs, review/setup/scorecard/no_order_kind.tsv
   no GR code: 65 GRs, review/setup/scorecard/no_gr_code.tsv
-  no signature section: 16 GRs, review/setup/scorecard/no_signature_section.tsv
-  flagged: list lines read as one paragraph: 55 GRs, review/setup/scorecard/flagged_list_lines_read_as_one_paragraph.tsv
-  flagged: suspect characters: 328 GRs, review/setup/scorecard/flagged_suspect_characters.tsv
-  issue date differs from the portal's: 23 GRs (15 within a month), review/setup/scorecard/dates.tsv
+  flagged: list lines read as one paragraph: 43 GRs, review/setup/scorecard/flagged_list_lines_read_as_one_paragraph.tsv
+  issue date differs from the portal's: 21 GRs (13 within a month), review/setup/scorecard/dates.tsv
 
 20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv
 for a person to read: review/setup/scorecard.html
