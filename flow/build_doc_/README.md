@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 2,033 files (written by `docflow export`).
+Over 2,035 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
@@ -13,7 +13,7 @@ Over 2,033 files (written by `docflow export`).
 | text | `core:text_unread` | warning | 4 | 0.2% | 5 |
 | text | `unipdf:unconverted_char` | warning | 1 | 0.0% | 3 |
 | text | `core:text_broken_reph` | warning | 2 | 0.1% | 2 |
-| text_check | `core:text_suspect` | info | 292 | 14.4% | 502 |
+| text_check | `core:text_suspect` | info | 292 | 14.3% | 502 |
 | text_check | `core:text_suspect` | warning | 33 | 1.6% | 101 |
 | turned | `core:page_turned` | warning | 4 | 0.2% | 35 |
 | ink | `core:page_unread` | warning | 1 | 0.0% | 1 |
@@ -29,7 +29,7 @@ Over 2,033 files (written by `docflow export`).
 | role_check | `core:value_missing` | warning | 32 | 1.6% | 32 |
 | role_check | `core:date_order` | warning | 21 | 1.0% | 21 |
 | role_check | `core:section_missing` | warning | 6 | 0.3% | 6 |
-| block_check | `core:block_unfinished` | info | 388 | 19.1% | 2,230 |
+| block_check | `core:block_unfinished` | info | 389 | 19.1% | 2,231 |
 | block_check | `core:table_review` | info | 344 | 16.9% | 859 |
 | block_check | `core:lines_run_together` | info | 43 | 2.1% | 50 |
 | main_text | `core:split_disagrees` | info | 85 | 4.2% | 85 |
